@@ -16,6 +16,7 @@ Le réseau est animé par une équipe inter-établissements :
 - **Cédric Midoux** (INRAE, UR PROSE & UR MaIAGE)
 - **Jean-François Rey** (INRAE, UR BioSP)
 - **Virginie Rossard** (INRAE, UR LBE)
+- **Aymeric Stamm** (CNRS, laboratoire de mathématiques Jean Leray)
 - **François Tilmant** (INRAE, UR HYCAR)
 - **Olivier Vu Thanh** (BRGM, éq. Hydrogéologie)
 
